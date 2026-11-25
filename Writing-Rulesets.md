@@ -6,7 +6,7 @@ A _ruleset_ is the object referenced by Ct2 to give it its functionality. Specif
 The title of a ruleset is purely visual. When using Ct2's menus, most of the time a ruleset will be identified by this string.
 ## Loops
 A loop is a small bit of logic that Ct2 uses to type special characters. A loop consists of an _entry symbol_, and all of the following _loop symbols_. Here's an example of a loop found in the `french` ruleset:
-	`e: é → è → ê → ë
+	`e: é → è → ê → ë`
 This loop has an entry symbol `e` and the loop symbols are the last four characters **é**, **è**, **ê**, and **ë**. When you activate the loop with the entry character `e`, you will initially type the first loop symbol **é**, and successive times activating this loop you will go to the next. It is called a loop because you at the end, you end up going all the way back around. That is, if you have typed **ë** and then activate it, you will end up with **é**. An individual activation of this loop is called a step.
 
 If you have ever used LINK! typeit.com, it is the same method.
