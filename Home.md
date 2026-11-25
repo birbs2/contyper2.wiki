@@ -1,6 +1,6 @@
 Welcome to the Contyper 2 wiki!
 # Current Wiki Articles
-* coming soon...
+* To read about rulesets, see [Writing Rulesets](Writing-Rulesets)
 
 # About Ct2
 Contyper 2 (Ct2 for short) is an application that makes it easy to type special characters without copy-pasting from something like charmap or google. Mainly created to allow me to type diacritics for my conlangs, this application is guided by the following principles:
