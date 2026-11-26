@@ -43,6 +43,3 @@ sections:
 Writing loops is slightly confusing. Each loop is an object, composed of one key and one value. For example, let's look at a small section of the `french.yaml` file: `0 e: [é, è, ê, ë]`
 * The key is `0 e`. This is the layer number for this specific loop, a space, and then the entry symbol. These must be separated by a space and it must have a number, even if it's 0. If multiple loops have the same entry symbol and layer, one of them will be ignored.
 * The value is `[é, è, ê, ë]`, which is the list of loop symbols, separated by commas.
-
-## Tips for Ruleset Writing
-* Some characters have special meaning in YAML. Using an editor that can do syntax highlighting is useful, such as VS Code. To fix these issues, it's possible to add explicit quotations around text to ensure that it's read as a string literal.
